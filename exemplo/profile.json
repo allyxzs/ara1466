@@ -1,0 +1,13 @@
+{
+  "name": "Demo student",
+  "skills": {
+    "math": 5,
+    "physics": 4,
+    "coding": 3,
+    "engineering": 5,
+    "research": 2,
+    "biology": 1,
+    "communication": 3,
+    "teamwork": 4
+  }
+}
